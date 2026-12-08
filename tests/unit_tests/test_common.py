@@ -1,4 +1,4 @@
-""" test_common.py """
+"""test_common.py"""
 
 import unittest
 

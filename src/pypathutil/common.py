@@ -1,4 +1,4 @@
-""" common.py """
+"""common.py"""
 
 import os
 
